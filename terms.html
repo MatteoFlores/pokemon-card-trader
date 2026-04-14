@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms &amp; Conditions — Pokémon Card Trader</title>
+  <meta name="description" content="Terms and Conditions for Pokémon Card Trader at Ninja Exchange, Carlsbad CA." />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg-deep:    #0b0f1a;
+      --bg-card:    #111827;
+      --bg-card2:   #141d2e;
+      --accent:     #1e40af;
+      --accent-lit: #3b82f6;
+      --text:       #e2e8f0;
+      --text-muted: #94a3b8;
+      --border:     #1e293b;
+      --white:      #ffffff;
+      --radius:     12px;
+      --max-w:      720px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg-deep);
+      color: var(--text);
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    a { color: var(--accent-lit); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Nav */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11, 15, 26, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-logo {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-logo .pokeball {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, var(--accent-lit) 50%, var(--white) 50%);
+      border: 2px solid var(--accent-lit);
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .nav-logo .pokeball::after {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--bg-deep);
+      border: 1.5px solid var(--accent-lit);
+    }
+
+    .nav-back {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .nav-back:hover { color: var(--white); text-decoration: none; }
+
+    /* Main content */
+    .page-wrap {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 60px 24px 80px;
+    }
+
+    .page-label {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent-lit);
+      margin-bottom: 12px;
+    }
+
+    .page-title {
+      font-size: clamp(1.8rem, 5vw, 2.6rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+
+    .page-meta {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 48px;
+    }
+
+    .policy-section {
+      margin-bottom: 40px;
+    }
+
+    .policy-section h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .policy-section p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .policy-section ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .policy-section ul li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .policy-section ul li::before {
+      content: '→';
+      color: var(--accent-lit);
+      flex-shrink: 0;
+    }
+
+    .highlight-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent-lit);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: 16px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 24px;
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+
+    footer p {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    footer p + p { margin-top: 6px; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <div class="pokeball"></div>
+        Pokémon Card Trader
+      </div>
+      <a class="nav-back" href="index.html">← Back to Home</a>
+    </div>
+  </nav>
+
+  <div class="page-wrap">
+    <span class="page-label">Legal</span>
+    <h1 class="page-title">Terms &amp; Conditions</h1>
+    <p class="page-meta">Last updated: April 2025 · Pokémon Card Trader at Ninja Exchange, Carlsbad, CA</p>
+
+    <div class="policy-section">
+      <h2>Agreement to Terms</h2>
+      <p>
+        By using the Pokémon Card Trader kiosk or receiving SMS notifications from our service,
+        you agree to these Terms &amp; Conditions. If you do not agree, please do not use the service.
+      </p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Service Location &amp; Availability</h2>
+      <p>
+        Pokémon Card Trader is a locally-operated service available exclusively at:
+      </p>
+      <div class="highlight-box">
+        <strong style="color:var(--text);">Ninja Exchange</strong><br />
+        2561 El Camino Real, Carlsbad, CA 92008<br />
+        Operating hours: <strong style="color:var(--text);">Friday through Sunday</strong>
+      </div>
+      <p style="margin-top:16px;">
+        The service is only accessible in person at the above location during operating hours.
+        It is not available remotely, online, or at any other location.
+      </p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Eligibility &amp; Physical Presence</h2>
+      <p>To use Pokémon Card Trader, you must:</p>
+      <ul>
+        <li>Be physically present at Ninja Exchange during operating hours</li>
+        <li>Access the service directly at the on-site kiosk</li>
+        <li>Voluntarily provide your phone number to receive trade notifications</li>
+      </ul>
+      <p style="margin-top:12px;">
+        The service is intended for use during a single visit. Listings and associated data are
+        not carried over between visits.
+      </p>
+    </div>
+
+    <div class="policy-section">
+      <h2>SMS Notifications</h2>
+      <p>
+        By entering your phone number at the kiosk, you consent to receive SMS trade notifications
+        as described in our <a href="privacy.html">Privacy Policy</a>. You may opt out at any time
+        by replying <strong style="color:var(--white);">STOP</strong> to any message.
+        Reply <strong style="color:var(--white);">HELP</strong> for support.
+      </p>
+      <p>Message frequency varies. Message and data rates may apply.</p>
+    </div>
+
+    <div class="policy-section">
+      <h2>User Conduct</h2>
+      <p>Users agree to:</p>
+      <ul>
+        <li>Use the platform only for legitimate Pokémon card trading</li>
+        <li>Provide accurate information about cards listed</li>
+        <li>Treat other users respectfully during all interactions</li>
+        <li>Not misuse the kiosk system or attempt to interfere with its operation</li>
+      </ul>
+    </div>
+
+    <div class="policy-section">
+      <h2>No Guarantee of Trades</h2>
+      <p>
+        Pokémon Card Trader facilitates connections between traders but does not guarantee that
+        any trade will be completed. All trades are voluntary and at the sole discretion of
+        the individuals involved. We are not responsible for disputes arising from trades.
+      </p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Service Termination</h2>
+      <p>
+        Pokémon Card Trader reserves the right to suspend, modify, or terminate the service
+        at any time, for any reason, without prior notice. This includes the right to remove
+        any user's listing or restrict access to the kiosk.
+      </p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Disclaimer of Liability</h2>
+      <p>
+        Pokémon Card Trader is provided "as is." We make no warranties regarding the reliability
+        or availability of the service. We are not liable for any loss, damage, or disputes
+        arising from use of the platform or any trade conducted through it.
+      </p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Changes to These Terms</h2>
+      <p>
+        We may update these Terms &amp; Conditions at any time. Continued use of the service
+        constitutes acceptance of the updated terms.
+      </p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Contact</h2>
+      <p>Questions about these Terms &amp; Conditions? Contact us:</p>
+      <div class="highlight-box">
+        <strong style="color:var(--text);">Matteo Flores</strong><br />
+        Email: <a href="mailto:projectmidnightapp@gmail.com">projectmidnightapp@gmail.com</a><br />
+        Location: Ninja Exchange, 2561 El Camino Real, Carlsbad, CA 92008
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Pokémon Card Trader · Ninja Exchange, Carlsbad, CA</p>
+    <p>Pokémon and all related names are trademarks of Nintendo / Creatures Inc. / GAME FREAK inc. This platform is independently operated and not affiliated with or endorsed by The Pokémon Company.</p>
+  </footer>
+
+</body>
+</html>
