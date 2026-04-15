@@ -35,162 +35,78 @@
     a { color: var(--accent-lit); text-decoration: none; }
     a:hover { text-decoration: underline; }
 
-    /* Nav */
     nav {
-      position: sticky;
-      top: 0;
-      z-index: 100;
+      position: sticky; top: 0; z-index: 100;
       background: rgba(11, 15, 26, 0.92);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
 
     .nav-inner {
-      max-width: var(--max-w);
-      margin: 0 auto;
-      padding: 0 24px;
-      height: 60px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
+      max-width: var(--max-w); margin: 0 auto; padding: 0 24px;
+      height: 60px; display: flex; align-items: center; justify-content: space-between;
     }
 
     .nav-logo {
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--white);
-      display: flex;
-      align-items: center;
-      gap: 8px;
+      font-size: 1rem; font-weight: 700; color: var(--white);
+      display: flex; align-items: center; gap: 8px;
     }
 
     .nav-logo .pokeball {
-      width: 22px;
-      height: 22px;
-      border-radius: 50%;
+      width: 22px; height: 22px; border-radius: 50%;
       background: linear-gradient(180deg, var(--accent-lit) 50%, var(--white) 50%);
-      border: 2px solid var(--accent-lit);
-      position: relative;
-      flex-shrink: 0;
+      border: 2px solid var(--accent-lit); position: relative; flex-shrink: 0;
     }
 
     .nav-logo .pokeball::after {
-      content: '';
-      position: absolute;
-      top: 50%; left: 50%;
-      transform: translate(-50%, -50%);
-      width: 6px; height: 6px;
-      border-radius: 50%;
-      background: var(--bg-deep);
-      border: 1.5px solid var(--accent-lit);
+      content: ''; position: absolute; top: 50%; left: 50%;
+      transform: translate(-50%, -50%); width: 6px; height: 6px;
+      border-radius: 50%; background: var(--bg-deep); border: 1.5px solid var(--accent-lit);
     }
 
-    .nav-back {
-      font-size: 0.875rem;
-      color: var(--text-muted);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
+    .nav-back { font-size: 0.875rem; color: var(--text-muted); display: flex; align-items: center; gap: 6px; }
     .nav-back:hover { color: var(--white); text-decoration: none; }
 
-    /* Main content */
-    .page-wrap {
-      max-width: var(--max-w);
-      margin: 0 auto;
-      padding: 60px 24px 80px;
-    }
+    .page-wrap { max-width: var(--max-w); margin: 0 auto; padding: 60px 24px 80px; }
 
     .page-label {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--accent-lit);
-      margin-bottom: 12px;
+      display: inline-block; font-size: 0.75rem; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-lit); margin-bottom: 12px;
     }
 
     .page-title {
-      font-size: clamp(1.8rem, 5vw, 2.6rem);
-      font-weight: 800;
-      color: var(--white);
-      line-height: 1.15;
-      margin-bottom: 10px;
+      font-size: clamp(1.8rem, 5vw, 2.6rem); font-weight: 800; color: var(--white);
+      line-height: 1.15; margin-bottom: 10px;
     }
 
-    .page-meta {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      margin-bottom: 48px;
-    }
+    .page-meta { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 48px; }
 
-    .policy-section {
-      margin-bottom: 40px;
-    }
+    .policy-section { margin-bottom: 40px; }
 
     .policy-section h2 {
-      font-size: 1.1rem;
-      font-weight: 700;
-      color: var(--white);
-      margin-bottom: 12px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--border);
+      font-size: 1.1rem; font-weight: 700; color: var(--white); margin-bottom: 12px;
+      padding-bottom: 10px; border-bottom: 1px solid var(--border);
     }
 
-    .policy-section p {
-      font-size: 0.95rem;
-      color: var(--text-muted);
-      margin-bottom: 10px;
-    }
+    .policy-section p { font-size: 0.95rem; color: var(--text-muted); margin-bottom: 10px; }
 
-    .policy-section ul {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      margin-top: 8px;
-    }
+    .policy-section ul { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
 
     .policy-section ul li {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      font-size: 0.9rem;
-      color: var(--text-muted);
+      display: flex; align-items: flex-start; gap: 10px;
+      font-size: 0.9rem; color: var(--text-muted);
     }
 
-    .policy-section ul li::before {
-      content: '→';
-      color: var(--accent-lit);
-      flex-shrink: 0;
-    }
+    .policy-section ul li::before { content: '→'; color: var(--accent-lit); flex-shrink: 0; }
 
     .highlight-box {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--accent-lit);
-      border-radius: var(--radius);
-      padding: 20px 24px;
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      margin-top: 16px;
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-left: 3px solid var(--accent-lit); border-radius: var(--radius);
+      padding: 20px 24px; font-size: 0.9rem; color: var(--text-muted); margin-top: 16px;
     }
 
-    /* Footer */
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 28px 24px;
-      max-width: var(--max-w);
-      margin: 0 auto;
-    }
-
-    footer p {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-    }
-
+    footer { border-top: 1px solid var(--border); padding: 28px 24px; max-width: var(--max-w); margin: 0 auto; }
+    footer p { font-size: 0.8rem; color: var(--text-muted); }
     footer p + p { margin-top: 6px; }
   </style>
 </head>
@@ -207,79 +123,116 @@
   </nav>
 
   <div class="page-wrap">
-    <span class="page-label">Legal</span>
+    <span class="page-label">Privacy</span>
     <h1 class="page-title">Privacy Policy</h1>
     <p class="page-meta">Last updated: April 2025 · Pokémon Card Trader at Ninja Exchange, Carlsbad, CA</p>
 
     <div class="policy-section">
       <h2>Overview</h2>
       <p>
-        Pokémon Card Trader ("we", "us", "our") operates a locally-hosted card trading platform
-        at Ninja Exchange, 2561 El Camino Real, Carlsbad, CA 92008. This Privacy Policy explains
-        what information we collect, how we use it, and how we protect it.
+        Pokémon Card Trader is a locally operated in-person trading platform at Ninja Exchange, Carlsbad, CA.
+        This Privacy Policy explains what information we collect, how it is used, and how it is protected.
+        We are committed to collecting only what is necessary and handling it responsibly.
       </p>
     </div>
 
     <div class="policy-section">
-      <h2>Information We Collect</h2>
-      <p>We collect only one type of personal information:</p>
+      <h2>What We Collect</h2>
+      <p>We collect only one piece of personal information:</p>
       <ul>
-        <li><strong style="color:var(--text);">Phone number</strong> — voluntarily entered by the user at the on-site kiosk for the sole purpose of receiving SMS trade notifications during their visit.</li>
+        <li>Your <strong style="color:var(--text);">phone number</strong>, entered voluntarily at the on-site kiosk when you choose to register for trade notifications</li>
       </ul>
-      <p style="margin-top:12px;">We do not collect names, email addresses, payment information, or any other personal data.</p>
+      <p style="margin-top:12px;">
+        We do not collect your name, email address, location data, payment information, or any other
+        personal identifiers. No account is created and no login credentials are stored.
+      </p>
     </div>
 
     <div class="policy-section">
-      <h2>How We Use Your Information</h2>
-      <p>Your phone number is used exclusively to send the following SMS notifications:</p>
+      <h2>How Your Phone Number Is Used</h2>
+      <p>Your phone number is used solely for the following purposes:</p>
       <ul>
-        <li>A notification that another visitor is interested in trading your listed Pokémon cards</li>
-        <li>A follow-up if no response is received within the trade time limit</li>
-        <li>A notification if a trade offer is declined or expires</li>
+        <li>Sending an SMS notification when another visitor expresses interest in trading for your listed cards</li>
+        <li>Sending a follow-up reminder if you have not responded to a trade offer within the time window</li>
+        <li>Sending a notification if a trade offer is declined or has expired</li>
       </ul>
-      <p style="margin-top:12px;">Your phone number is <strong style="color:var(--text);">never</strong> used for marketing, promotions, or any purpose outside of trade notifications during your visit.</p>
-    </div>
-
-    <div class="policy-section">
-      <h2>Data Sharing</h2>
-      <p>
-        Your phone number is <strong style="color:var(--text);">never sold, rented, or shared</strong> with any third party,
-        including advertisers, data brokers, or marketing services. No personal data collected by
-        Pokémon Card Trader is transferred to or accessed by outside parties.
+      <p style="margin-top:12px;">
+        Your phone number is <strong style="color:var(--text);">never used for marketing</strong>,
+        promotional messages, or any purpose unrelated to facilitating a trade during your active visit.
       </p>
     </div>
 
     <div class="policy-section">
-      <h2>Data Retention</h2>
+      <h2>No Third-Party Sharing or Sale</h2>
       <p>
-        All phone numbers are <strong style="color:var(--text);">permanently deleted within 72 hours</strong> of collection.
-        We do not maintain long-term records of user phone numbers.
+        Your phone number is <strong style="color:var(--text);">never sold, rented, traded, or shared</strong>
+        with any third party under any circumstances. This includes advertisers, data brokers,
+        analytics companies, or any other external service.
+      </p>
+      <p>
+        SMS messages are delivered via Twilio, a third-party messaging provider. Twilio receives only
+        the recipient phone number and message content required to deliver the SMS. Twilio's handling
+        of that data is governed by their own
+        <a href="https://www.twilio.com/en-us/legal/privacy" target="_blank" rel="noopener">Privacy Policy</a>.
+        No other third parties receive your phone number.
       </p>
     </div>
 
     <div class="policy-section">
-      <h2>SMS Opt-Out</h2>
+      <h2>Data Retention &amp; Deletion</h2>
       <p>
-        You may opt out of SMS notifications at any time by replying <strong style="color:var(--white);">STOP</strong> to any message you receive.
-        Reply <strong style="color:var(--white);">HELP</strong> for support.
-        Message frequency varies. Message and data rates may apply.
+        All phone numbers collected are <strong style="color:var(--text);">permanently deleted within 72 hours</strong>
+        of collection. There is no long-term database, no backup retention beyond this window, and no
+        ongoing storage of your contact information after your visit.
       </p>
+    </div>
+
+    <div class="policy-section">
+      <h2>SMS Opt-In &amp; Opt-Out</h2>
+      <p>
+        You provide explicit consent to receive SMS notifications by checking the opt-in checkbox at the
+        kiosk before submitting your phone number. This consent is required — the kiosk will not submit
+        your number without it.
+      </p>
+      <p>
+        You may opt out at any time by replying <strong style="color:var(--white);">STOP</strong> to any
+        message you receive. You will receive a confirmation and no further messages will be sent.
+        Reply <strong style="color:var(--white);">HELP</strong> for assistance.
+      </p>
+      <p>Message frequency varies. Message and data rates may apply.</p>
     </div>
 
     <div class="policy-section">
       <h2>Security</h2>
       <p>
-        Phone numbers are stored only on the local on-site kiosk system and are not transmitted to
-        external servers or databases beyond what is required to deliver SMS messages through our
-        messaging provider.
+        The platform runs locally on a single on-site computer at Ninja Exchange. Phone numbers are stored
+        only on that local device and are not transmitted to or stored on any external server beyond what
+        is required by Twilio to deliver SMS messages. The device is not publicly accessible.
+      </p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Children's Privacy</h2>
+      <p>
+        This service is not directed at children under the age of 13. We do not knowingly collect
+        personal information from children under 13.
+      </p>
+    </div>
+
+    <div class="policy-section">
+      <h2>Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any changes will be reflected on this page
+        with an updated date. Continued use of the kiosk after changes constitutes acceptance of the updated policy.
       </p>
     </div>
 
     <div class="policy-section">
       <h2>Contact</h2>
-      <p>If you have any questions about this Privacy Policy, please contact:</p>
+      <p>If you have questions or concerns about this Privacy Policy, please contact us:</p>
       <div class="highlight-box">
-        <strong style="color:var(--text);">Matteo Flores</strong><br />
+        <strong style="color:var(--text);">Pokémon Card Trader</strong><br />
+        Operated by: Matteo Flores<br />
         Email: <a href="mailto:projectmidnightapp@gmail.com">projectmidnightapp@gmail.com</a><br />
         Location: Ninja Exchange, 2561 El Camino Real, Carlsbad, CA 92008
       </div>
@@ -288,7 +241,12 @@
 
   <footer>
     <p>© 2025 Pokémon Card Trader · Ninja Exchange, Carlsbad, CA</p>
-    <p>Pokémon and all related names are trademarks of Nintendo / Creatures Inc. / GAME FREAK inc. This platform is independently operated and not affiliated with or endorsed by The Pokémon Company.</p>
+    <p>
+      <a href="index.html">Home</a>
+      <span style="margin:0 8px;color:var(--border);">·</span>
+      <a href="terms.html">Terms &amp; Conditions</a>
+    </p>
+    <p style="margin-top:8px;">Pokémon and all related names are trademarks of Nintendo / Creatures Inc. / GAME FREAK inc. This platform is independently operated and not affiliated with or endorsed by The Pokémon Company.</p>
   </footer>
 
 </body>
